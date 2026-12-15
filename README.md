@@ -43,6 +43,12 @@ codex plugin marketplace add lingui/skills
 codex plugin add lingui@lingui-skills
 ```
 
+### Antigravity
+
+```bash
+agy plugin install https://github.com/lingui/skills
+```
+
 ### Other Agent Tools (Plugin Install)
 
 The repo is also installable as a plugin via the [`plugins` CLI](https://npmx.dev/package/plugins), which auto-detects your installed agent tools (Claude Code, Cursor, Codex, Grok Build, Kimi Code, GitHub Copilot CLI, VS Code) and installs through each tool's native plugin system:
