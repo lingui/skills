@@ -36,6 +36,13 @@ All skills load automatically. Every commit to `main` is a new plugin version, s
 
 Where the `/plugin` panel is not available, such as in IDE extensions, run `claude plugin update lingui@lingui-skills` in a terminal instead. A running session keeps the version it started with, so new skills appear after `/reload-plugins` or a restart. Note that `/plugin marketplace update` only refreshes the catalog and does not update the installed plugin.
 
+### Codex
+
+```bash
+codex plugin marketplace add lingui/skills
+codex plugin add lingui@lingui-skills
+```
+
 ### Other Agent Tools (Plugin Install)
 
 The repo is also installable as a plugin via the [`plugins` CLI](https://npmx.dev/package/plugins), which auto-detects your installed agent tools (Claude Code, Cursor, Codex, Grok Build, Kimi Code, GitHub Copilot CLI, VS Code) and installs through each tool's native plugin system:
